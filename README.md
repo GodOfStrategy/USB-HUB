@@ -127,4 +127,6 @@ External 24 MHz crystal used for hub clock generation.
 | JLCPCBA Coupon | -$15.00 |
 | **Grand Total** | **$173.75** |
 
+<img width="1456" height="492" alt="image" src="https://github.com/user-attachments/assets/e6872499-e8e0-4ba6-890c-04c5d05ede71" />
+(This screenshot shows 8$ for the pcb I know, but this is because I have used the website for the qoute and the website mentions a 2$ price if ordering through JLCONE)
 
